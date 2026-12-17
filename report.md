@@ -6,17 +6,17 @@ Each mod's patches are tested daily against the latest Proxmox VE packages
 from the `pve-no-subscription` repository. "Packages" lists the exact
 versions of the packages the mod patches, as downloaded for that run.
 
-Last updated: 2026-12-16T17:13:12Z
+Last updated: 2026-12-17T13:00:10Z
 
 | Mod | Status | Last checked | Last passing | Failing since | Last failing |
 |-----|--------|--------------|--------------|---------------|--------------|
-| `guest_summary` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
-| `nag_screen` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`proxmox-widget-toolkit 5.2.24`<br>`pve-manager 9.3.1`<br>`pve-yew-mobile-gui 0.8.0` | – | – |
-| `network_topology` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
-| `node_info` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
-| `node_search` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
-| `oidc_access_policy` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
-| `ups` | passing | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707) | [2026-12-16](https://github.com/SethDrake/PVE-mods/actions/runs/49855868707)<br>`pve-manager 9.3.1` | – | – |
+| `guest_summary` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
+| `nag_screen` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`proxmox-widget-toolkit 5.2.24`<br>`pve-manager 9.3.1`<br>`pve-yew-mobile-gui 0.8.0` | – | – |
+| `network_topology` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
+| `node_info` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
+| `node_search` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
+| `oidc_access_policy` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
+| `ups` | passing | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372) | [2026-12-17](https://github.com/SethDrake/PVE-mods/actions/runs/50058326372)<br>`pve-manager 9.3.1` | – | – |
 
 A failing mod means its patches no longer apply cleanly to the newest
 Proxmox packages; a fix is tracked in an open
