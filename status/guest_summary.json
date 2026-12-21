@@ -1,14 +1,14 @@
 {
   "mod": "guest_summary",
   "status": "passing",
-  "last_checked": "2026-12-20",
+  "last_checked": "2026-12-21",
   "pve_mods_version": "2.3.2+daily.d4eced9",
-  "run_url": "https://github.com/SethDrake/PVE-mods/actions/runs/50623185328",
+  "run_url": "https://github.com/SethDrake/PVE-mods/actions/runs/50830660609",
   "last_passing": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "packages": {
       "pve-manager": "9.3.1"
     },
-    "run_url": "https://github.com/SethDrake/PVE-mods/actions/runs/50623185328"
+    "run_url": "https://github.com/SethDrake/PVE-mods/actions/runs/50830660609"
   }
 }
